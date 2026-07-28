@@ -28,7 +28,7 @@ const SubjectsList = () => {
          columns: useMemo<ColumnDef<Subject>[]>(()=> [
              {
                  id: 'code',
-                 accessor: "code",
+                 accessorKey: "code",
                  size: 100,
                  header: ()=> <p className="column-title ml-2">Code</p>,
                  cell: ({ getValue })=> <Badge>{getValue<string>()}</Badge>
@@ -44,7 +44,7 @@ const SubjectsList = () => {
              },
              {
                  id: 'department',
-                 accessorKey: 'department',
+                 accessorKey: 'department.name',
                  size:150,
                  header: ()=><p className="column-title">Department</p>,
                  cell:({ getValue })=><Badge
